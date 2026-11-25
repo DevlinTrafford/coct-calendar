@@ -814,4 +814,150 @@ STATUS:CONFIRMED
 URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
  meetings
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PLANNING] Planning Appeals Advisory Panel
+DTSTART;TZID=Africa/Johannesburg:20270112T110000
+DTEND;TZID=Africa/Johannesburg:20270112T140000
+DTSTAMP:20261125T111258Z
+UID:coct-council-17152@coct-calendar
+DESCRIPTION:Topics: PLANNING\nType: Ordinary\nAgendas\, reports and minute
+ s: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteem
+ eetings
+LAST-MODIFIED:20261125T111258Z
+LOCATION:Ray Alexander Simon Room Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COUNCIL] Mayoral Committee
+DTSTART;TZID=Africa/Johannesburg:20270119T110000
+DTEND;TZID=Africa/Johannesburg:20270119T140000
+DTSTAMP:20261125T113416Z
+UID:coct-council-17157@coct-calendar
+DESCRIPTION:Topics: COUNCIL\nType: Ordinary\nAgendas\, reports and minutes
+ : https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteeme
+ etings
+LAST-MODIFIED:20261125T113416Z
+LOCATION:Council Chamber Cape Town Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Special Audit and Performance Audit Committee
+DTSTART;TZID=Africa/Johannesburg:20270127T090000
+DTEND;TZID=Africa/Johannesburg:20270127T120000
+DTSTAMP:20261125T122929Z
+UID:coct-council-17165@coct-calendar
+DESCRIPTION:Type: Special\nAdjustment Audit Plan\nAgendas\, reports and mi
+ nutes: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommit
+ teemeetings
+LAST-MODIFIED:20261125T122929Z
+LOCATION:Hybrid Meeting
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Naming Committee
+DTSTART;TZID=Africa/Johannesburg:20270127T110000
+DTEND;TZID=Africa/Johannesburg:20270127T140000
+DTSTAMP:20261125T123224Z
+UID:coct-council-17166@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261125T123224Z
+LOCATION:Microsoft Teams
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[BUDGET] Council
+DTSTART;TZID=Africa/Johannesburg:20270128T100000
+DTEND;TZID=Africa/Johannesburg:20270128T170000
+DTSTAMP:20261125T123658Z
+UID:coct-council-17167@coct-calendar
+DESCRIPTION:Topics: BUDGET\nType: Ordinary\nOrdinary and Adjustments Budge
+ t\nAgendas\, reports and minutes: https://web1.capetown.gov.za/web1/counci
+ lhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261125T123658Z
+LOCATION:Venue To Be Confirmed
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Special Municipal Public Accounts Committee
+DTSTART;TZID=Africa/Johannesburg:20270129T100000
+DTEND;TZID=Africa/Johannesburg:20270129T140000
+DTSTAMP:20261125T124838Z
+UID:coct-council-17168@coct-calendar
+DESCRIPTION:Type: Special\nAGSA Briefing\nAgendas\, reports and minutes: h
+ ttps://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeeti
+ ngs
+LAST-MODIFIED:20261125T124838Z
+LOCATION:Venue To Be Confirmed
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Community Services and Health Portfolio Committee
+DTSTART;TZID=Africa/Johannesburg:20270201T100000
+DTEND;TZID=Africa/Johannesburg:20270201T140000
+DTSTAMP:20261125T125518Z
+UID:coct-council-17169@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261125T125518Z
+LOCATION:Committee Room A  5th Flr  Podium  Cape Town
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finance PC
+DTSTART;TZID=Africa/Johannesburg:20270201T101000
+DTEND;TZID=Africa/Johannesburg:20270201T140000
+DTSTAMP:20261125T125738Z
+UID:coct-council-17170@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261125T125738Z
+LOCATION:Meeting Room 2  6th Flr Podium  Cape Town
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Urban Waste Management Portfolio Committee
+DTSTART;TZID=Africa/Johannesburg:20270201T103000
+DTEND;TZID=Africa/Johannesburg:20270201T140000
+DTSTAMP:20261125T125903Z
+UID:coct-council-17171@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261125T125903Z
+LOCATION:Council Chamber Cape Town Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PLANNING] Future Planning and Resilience Portfolio Committee
+DTSTART;TZID=Africa/Johannesburg:20270201T110000
+DTEND;TZID=Africa/Johannesburg:20270201T140000
+DTSTAMP:20261125T130129Z
+UID:coct-council-17172@coct-calendar
+DESCRIPTION:Topics: PLANNING\nType: Ordinary\nAgendas\, reports and minute
+ s: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteem
+ eetings
+LAST-MODIFIED:20261125T130129Z
+LOCATION:Committee Room D  5th Floor  Podium
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
 END:VCALENDAR
