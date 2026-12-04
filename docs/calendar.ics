@@ -473,14 +473,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Special Audit and Performance Audit Committee
 DTSTART;TZID=Africa/Johannesburg:20270127T090000
-DTEND;TZID=Africa/Johannesburg:20270127T120000
-DTSTAMP:20261125T122929Z
+DTEND;TZID=Africa/Johannesburg:20270127T130000
+DTSTAMP:20261203T050510Z
 UID:coct-council-17165@coct-calendar
-DESCRIPTION:Type: Special\nAdjustment Audit Plan\nAgendas\, reports and mi
- nutes: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommit
- teemeetings
-LAST-MODIFIED:20261125T122929Z
-LOCATION:Hybrid Meeting
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261203T050510Z
+LOCATION:Committee Room A  5th Flr  Podium  Cape Town
 STATUS:CONFIRMED
 URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
  meetings
