@@ -459,12 +459,12 @@ BEGIN:VEVENT
 SUMMARY:[COUNCIL] Mayoral Committee
 DTSTART;TZID=Africa/Johannesburg:20270119T110000
 DTEND;TZID=Africa/Johannesburg:20270119T140000
-DTSTAMP:20261125T113416Z
+DTSTAMP:20261208T124830Z
 UID:coct-council-17157@coct-calendar
 DESCRIPTION:Topics: COUNCIL\nType: Ordinary\nAgendas\, reports and minutes
  : https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteeme
  etings
-LAST-MODIFIED:20261125T113416Z
+LAST-MODIFIED:20261208T124830Z
 LOCATION:Council Chamber Cape Town Civic Centre
 STATUS:CONFIRMED
 URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
