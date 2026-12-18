@@ -441,21 +441,6 @@ URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
  meetings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PLANNING] Planning Appeals Advisory Panel
-DTSTART;TZID=Africa/Johannesburg:20270112T110000
-DTEND;TZID=Africa/Johannesburg:20270112T140000
-DTSTAMP:20261214T091708Z
-UID:coct-council-17152@coct-calendar
-DESCRIPTION:Topics: PLANNING\nType: Ordinary\nAgendas\, reports and minute
- s: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteem
- eetings
-LAST-MODIFIED:20261214T091708Z
-LOCATION:Ray Alexander Simon Room Civic Centre
-STATUS:CONFIRMED
-URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
- meetings
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[COUNCIL] Mayoral Committee
 DTSTART;TZID=Africa/Johannesburg:20270119T110000
 DTEND;TZID=Africa/Johannesburg:20270119T140000
@@ -466,6 +451,21 @@ DESCRIPTION:Topics: COUNCIL\nType: Ordinary\nAgendas\, reports and minutes
  etings
 LAST-MODIFIED:20261211T091928Z
 LOCATION:Council Chamber Cape Town Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PLANNING] Planning Appeals Advisory Panel
+DTSTART;TZID=Africa/Johannesburg:20270120T110000
+DTEND;TZID=Africa/Johannesburg:20270120T140000
+DTSTAMP:20261218T092106Z
+UID:coct-council-17152@coct-calendar
+DESCRIPTION:Topics: PLANNING\nType: Ordinary\nAgendas\, reports and minute
+ s: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteem
+ eetings
+LAST-MODIFIED:20261218T092106Z
+LOCATION:Ray Alexander Simon Room Civic Centre
 STATUS:CONFIRMED
 URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
  meetings

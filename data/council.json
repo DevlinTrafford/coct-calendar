@@ -390,19 +390,6 @@
   "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
  },
  {
-  "uid": "coct-council-17152",
-  "title": "Planning Appeals Advisory Panel",
-  "date": "2027-01-12",
-  "start": "11:00",
-  "end": "14:00",
-  "location": "Ray Alexander Simon Room Civic Centre",
-  "cancelled": false,
-  "details": "",
-  "meeting_type": "Ordinary",
-  "modified": "2026-12-14T11:17:08.3861923",
-  "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
- },
- {
   "uid": "coct-council-17157",
   "title": "Mayoral Committee",
   "date": "2027-01-19",
@@ -413,6 +400,19 @@
   "details": "",
   "meeting_type": "Ordinary",
   "modified": "2026-12-11T11:19:28.0271583",
+  "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
+ },
+ {
+  "uid": "coct-council-17152",
+  "title": "Planning Appeals Advisory Panel",
+  "date": "2027-01-20",
+  "start": "11:00",
+  "end": "14:00",
+  "location": "Ray Alexander Simon Room Civic Centre",
+  "cancelled": false,
+  "details": "",
+  "meeting_type": "Ordinary",
+  "modified": "2026-12-18T11:21:06.0435646",
   "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
  },
  {
