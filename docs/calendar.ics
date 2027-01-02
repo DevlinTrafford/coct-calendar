@@ -1690,4 +1690,62 @@ STATUS:CONFIRMED
 URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
  meetings
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COUNCIL] Mayoral Committee
+DTSTART;TZID=Africa/Johannesburg:20270720T110000
+DTEND;TZID=Africa/Johannesburg:20270720T140000
+DTSTAMP:20261214T120550Z
+UID:coct-council-17382@coct-calendar
+DESCRIPTION:Topics: COUNCIL\nType: Ordinary\nAgendas\, reports and minutes
+ : https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteeme
+ etings
+LAST-MODIFIED:20261214T120550Z
+LOCATION:Council Chamber Cape Town Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PLANNING] Planning Appeals Advisory Panel
+DTSTART;TZID=Africa/Johannesburg:20270720T110000
+DTEND;TZID=Africa/Johannesburg:20270720T140000
+DTSTAMP:20261214T120607Z
+UID:coct-council-17384@coct-calendar
+DESCRIPTION:Topics: PLANNING\nType: Ordinary\nAgendas\, reports and minute
+ s: https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteem
+ eetings
+LAST-MODIFIED:20261214T120607Z
+LOCATION:Ray Alexander Simon Room Civic Centre
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Naming Committee
+DTSTART;TZID=Africa/Johannesburg:20270728T110000
+DTEND;TZID=Africa/Johannesburg:20270728T140000
+DTSTAMP:20261214T120850Z
+UID:coct-council-17392@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261214T120850Z
+LOCATION:Microsoft Teams
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Council
+DTSTART;TZID=Africa/Johannesburg:20270729T100000
+DTEND;TZID=Africa/Johannesburg:20270729T170000
+DTSTAMP:20261214T120915Z
+UID:coct-council-17393@coct-calendar
+DESCRIPTION:Type: Ordinary\nAgendas\, reports and minutes: https://web1.ca
+ petown.gov.za/web1/councilhubonline/councilandCommitteemeetings
+LAST-MODIFIED:20261214T120915Z
+LOCATION:Venue To Be Confirmed
+STATUS:CONFIRMED
+URL:https://web1.capetown.gov.za/web1/councilhubonline/councilandCommittee
+ meetings
+END:VEVENT
 END:VCALENDAR
